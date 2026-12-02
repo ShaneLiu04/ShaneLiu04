@@ -1,0 +1,52 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="788" height="188" viewBox="0 0 788 188" role="img" aria-labelledby="title desc">
+  <title id="title">ShaneLiu04 · AI Systems Engineer</title>
+  <desc id="desc">Profile header for ShaneLiu04, focused on edge AI, AI infrastructure and agent systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="0.55" stop-color="#EEF2FF"/>
+      <stop offset="1" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="0.65" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#CBD5E1" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#64748B" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="788" height="188" rx="24" fill="url(#bg)"/>
+  <rect width="788" height="188" rx="24" fill="url(#grid)"/>
+  <rect width="788" height="188" rx="24" fill="url(#dots)"/>
+  <circle cx="704" cy="28" r="92" fill="#7C3AED" opacity="0.055"/>
+  <circle cx="610" cy="164" r="76" fill="#2563EB" opacity="0.06"/>
+
+  <text x="40" y="43" fill="#2563EB" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="2.4">AI SYSTEMS ENGINEER</text>
+  <text x="40" y="92" fill="url(#name)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="42" font-weight="750" letter-spacing="-1">ShaneLiu04</text>
+  <text x="42" y="119" fill="#475569" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="500">Edge AI / AI Infra / Agent Systems</text>
+  <text x="40" y="148" fill="#334155" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Building local-first intelligence, from models to systems.</text>
+  <rect x="40" y="160" width="54" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <g transform="translate(548 30)">
+    <rect x="0.5" y="0.5" width="198" height="126" rx="16" fill="#FFFFFF" fill-opacity="0.55" stroke="#CBD5E1"/>
+    <path d="M20 28H178M20 56H178M20 84H178M20 112H178M48 17V115M98 17V115M148 17V115" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1"/>
+    <path d="M48 84L98 42L148 72L178 44" fill="none" stroke="url(#accent)" stroke-width="1.6" stroke-opacity="0.8"/>
+    <circle cx="48" cy="84" r="4.5" fill="#2563EB"/>
+    <circle cx="98" cy="42" r="4.5" fill="#7C3AED"/>
+    <circle cx="148" cy="72" r="4.5" fill="#2563EB"/>
+    <circle cx="178" cy="44" r="3.5" fill="#7C3AED"/>
+    <rect x="64" y="91" width="40" height="22" rx="5" fill="#EEF2FF" stroke="#C7D2FE"/>
+    <rect x="108" y="91" width="40" height="22" rx="5" fill="#F5F3FF" stroke="#DDD6FE"/>
+    <text x="84" y="106" text-anchor="middle" fill="#3730A3" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8" font-weight="700">EDGE</text>
+    <text x="128" y="106" text-anchor="middle" fill="#6D28D9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8" font-weight="700">AGENT</text>
+    <text x="0" y="148" fill="#64748B" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9" font-weight="600" letter-spacing="1.3">EDGE → INFRA → AGENT</text>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="788" height="220" viewBox="0 0 788 220" role="img" aria-labelledby="title desc">
+  <title id="title">ShaneLiu04 on GitHub</title>
+  <desc id="desc">A public snapshot of GitHub activity: contributions, current streak and longest streak.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D1A"/>
+      <stop offset="1" stop-color="#10162B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="788" height="220" rx="24" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="787" height="219" rx="23.5" fill="none" stroke="#1F2A44"/>
+  <text x="24" y="27" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9" font-weight="700" letter-spacing="2">ON GITHUB</text>
+  <text x="24" y="52" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="750">ShaneLiu04</text>
+  <text x="24" y="73" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5">A public trail of building, measuring, and learning.</text>
+
+  <text x="24" y="119" fill="#93C5FD" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="750">3,080</text>
+  <text x="24" y="139" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700">PUBLIC CONTRIBUTIONS</text>
+  <text x="24" y="155" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9">since Jan 2023</text>
+
+  <text x="228" y="119" fill="#93C5FD" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="750">54</text>
+  <text x="228" y="139" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700">CURRENT STREAK</text>
+  <text x="228" y="155" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9">days</text>
+
+  <text x="432" y="119" fill="#93C5FD" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="750">54</text>
+  <text x="432" y="139" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700">LONGEST STREAK</text>
+  <text x="432" y="155" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9">days</text>
+
+  <g transform="translate(596 40)">
+    <text x="0" y="0" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.2">PUBLIC ACTIVITY</text>
+    <g fill="#312E81">
+      <circle cx="0" cy="20" r="3"/><circle cx="16" cy="20" r="3"/><circle cx="32" cy="20" r="3"/><circle cx="48" cy="20" r="3"/><circle cx="64" cy="20" r="3"/><circle cx="80" cy="20" r="3"/><circle cx="96" cy="20" r="3"/><circle cx="112" cy="20" r="3"/><circle cx="128" cy="20" r="3"/><circle cx="144" cy="20" r="3"/>
+      <circle cx="0" cy="36" r="3"/><circle cx="16" cy="36" r="3"/><circle cx="64" cy="36" r="3"/><circle cx="80" cy="36" r="3"/><circle cx="112" cy="36" r="3"/><circle cx="144" cy="36" r="3"/>
+      <circle cx="0" cy="52" r="3"/><circle cx="32" cy="52" r="3"/><circle cx="48" cy="52" r="3"/><circle cx="96" cy="52" r="3"/><circle cx="128" cy="52" r="3"/><circle cx="144" cy="52" r="3"/>
+      <circle cx="16" cy="68" r="3"/><circle cx="48" cy="68" r="3"/><circle cx="64" cy="68" r="3"/><circle cx="80" cy="68" r="3"/><circle cx="112" cy="68" r="3"/><circle cx="128" cy="68" r="3"/>
+    </g>
+    <g fill="#6366F1">
+      <circle cx="32" cy="20" r="3"/><circle cx="96" cy="20" r="3"/><circle cx="32" cy="36" r="3"/><circle cx="96" cy="36" r="3"/><circle cx="16" cy="52" r="3"/><circle cx="64" cy="52" r="3"/><circle cx="112" cy="52" r="3"/><circle cx="0" cy="68" r="3"/><circle cx="32" cy="68" r="3"/><circle cx="96" cy="68" r="3"/><circle cx="144" cy="68" r="3"/>
+    </g>
+    <g fill="#A78BFA">
+      <circle cx="48" cy="36" r="3"/><circle cx="128" cy="36" r="3"/><circle cx="80" cy="52" r="3"/><circle cx="64" cy="68" r="3"/><circle cx="128" cy="68" r="3"/>
+    </g>
+    <path d="M0 84H144" stroke="url(#accent)" stroke-width="1" opacity="0.7"/>
+  </g>
+
+  <text x="24" y="196" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5">Live profile: github.com/ShaneLiu04</text>
+</svg>

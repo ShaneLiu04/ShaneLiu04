@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="32" viewBox="0 0 220 32" role="img" aria-label="MLX: ml-explore/mlx">
+  <title>MLX: ml-explore/mlx</title>
+  <rect x="0.5" y="0.5" width="219" height="31" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <path d="M8 .5H34V31.5H8A7.5 7.5 0 0 1 .5 24V8A7.5 7.5 0 0 1 8 .5Z" fill="#DBEAFE"/>
+  <path d="M34 .5V31.5" stroke="#BFDBFE"/>
+  <rect x="11" y="9" width="14" height="14" rx="4" fill="none" stroke="#1D4ED8" stroke-width="1.3"/>
+  <path d="M14.5 19.5V12.5L18 16L21.5 12.5V19.5" fill="none" stroke="#1D4ED8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="44" y="20.5" fill="#334155" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5"><tspan font-weight="700" fill="#0F172A">MLX</tspan> · ml-explore/mlx</text>
+</svg>
