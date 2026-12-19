@@ -24,7 +24,7 @@
   </picture></a>
 </p>
 
-<p align="center">聚焦<strong>端侧模型</strong>，<strong>Infra</strong> 与 <strong>Agent 架构设计</strong>，建设智能系统。</p>
+<p align="center"><strong>聚焦端侧大模型，Infra 与 Agent 架构设计，建设智能系统</strong></p>
 
 <p align="center">
   <picture>
