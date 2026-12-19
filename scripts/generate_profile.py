@@ -425,29 +425,26 @@ def center_ornament(theme: str, cx: float, cy: float) -> str:
 
 
 def heartbeat(theme: str) -> str:
-    """The horizontal pulse.svg waveform as a two-slot looping highlight queue."""
+    """The horizontal pulse.svg waveform, with one fading highlight that loops cleanly."""
     p = PALETTES[theme]
     body = '<g transform="translate(0 -58)">'
     body += path(PULSE_WAVE, p["accent2"], "none", 1.4, 'opacity=".28"')
-    for delay in (0.0, -1.5):
-        style = f' style="animation-delay:{delay}s"' if delay else ""
-        body += f'<g class="wave-fade"{style}>'
-        body += path(
-            PULSE_WAVE,
-            p["accent2"],
-            "none",
-            5.2,
-            f'pathLength="1000" class="wave-sweep" opacity=".10" stroke-linecap="round"{style}',
-        )
-        body += path(
-            PULSE_WAVE,
-            p["accent2"],
-            "none",
-            2.15,
-            f'pathLength="1000" class="wave-sweep" filter="url(#tinyGlow)" stroke-linecap="round"{style}',
-        )
-        body += "</g>"
-    body += "</g>"
+    body += '<g class="wave-fade">'
+    body += path(
+        PULSE_WAVE,
+        p["accent2"],
+        "none",
+        5.2,
+        'pathLength="1000" class="wave-sweep" opacity=".10" stroke-linecap="round"',
+    )
+    body += path(
+        PULSE_WAVE,
+        p["accent2"],
+        "none",
+        2.15,
+        'pathLength="1000" class="wave-sweep" filter="url(#tinyGlow)" stroke-linecap="round"',
+    )
+    body += "</g></g>"
     return body
 
 
