@@ -24,9 +24,7 @@
   </picture></a>
 </p>
 
-<p align="center">聚焦 <strong>端侧模型</strong>、<strong>AI Infra</strong> 与 <strong>Agent 系统架构</strong>，为物理智能体筑牢底座，构建万物互联的智能世界。</p>
-
-<p align="center">关注模型能力如何落到真实系统：<strong>端侧推理</strong> · <strong>服务效率</strong> · <strong>Agent 工具链</strong>。</p>
+<p align="center">聚焦<strong>端侧模型</strong>，<strong>Infra</strong> 与 <strong>Agent 架构设计</strong>，建设智能系统。</p>
 
 <p align="center">
   <picture>
