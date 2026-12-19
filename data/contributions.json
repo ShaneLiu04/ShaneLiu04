@@ -1,6 +1,6 @@
 {
-  "source": "https://github.com/users/ShaneLiu04/contributions?from=2026-01-01&to=2026-12-19",
-  "asOf": "2026-12-19",
+  "source": "https://github.com/users/ShaneLiu04/contributions?from=2026-01-01&to=2026-12-11",
+  "asOf": "2026-12-11",
   "days": [
     {
       "date": "2026-01-01",
@@ -1489,18 +1489,18 @@
     },
     {
       "date": "2026-10-25",
-      "level": 2,
-      "count": 60
+      "level": 1,
+      "count": 55
     },
     {
       "date": "2026-10-26",
       "level": 1,
-      "count": 25
+      "count": 22
     },
     {
       "date": "2026-10-27",
       "level": 1,
-      "count": 20
+      "count": 18
     },
     {
       "date": "2026-10-28",
@@ -1690,7 +1690,7 @@
     {
       "date": "2026-12-04",
       "level": 1,
-      "count": 6
+      "count": 1
     },
     {
       "date": "2026-12-05",
@@ -1720,61 +1720,21 @@
     {
       "date": "2026-12-10",
       "level": 3,
-      "count": 119
+      "count": 118
     },
     {
       "date": "2026-12-11",
-      "level": 1,
-      "count": 13
-    },
-    {
-      "date": "2026-12-12",
-      "level": 1,
-      "count": 17
-    },
-    {
-      "date": "2026-12-13",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2026-12-14",
-      "level": 1,
-      "count": 10
-    },
-    {
-      "date": "2026-12-15",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2026-12-16",
-      "level": 1,
-      "count": 1
-    },
-    {
-      "date": "2026-12-17",
-      "level": 1,
-      "count": 6
-    },
-    {
-      "date": "2026-12-18",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2026-12-19",
       "level": 0,
       "count": 0
     }
   ],
   "summary": {
-    "total": 3396,
-    "activeDays": 106,
-    "currentStreak": 77,
+    "total": 3327,
+    "activeDays": 98,
+    "currentStreak": 69,
     "currentStart": "2026-10-03",
-    "currentEnd": "2026-12-18",
-    "longestStreak": 77,
-    "longestEnd": "2026-12-18"
+    "currentEnd": "2026-12-10",
+    "longestStreak": 69,
+    "longestEnd": "2026-12-10"
   }
 }

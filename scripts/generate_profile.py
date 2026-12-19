@@ -338,16 +338,18 @@ text{{font-family:{MONO};}}
 .cursor{{animation:blink 1.2s step-end infinite;}}
 .status{{animation:status 2.6s ease-in-out infinite;}}
 .wave-sweep{{stroke-dasharray:140 2000;animation:wavesweep 3s linear infinite;}}
+.wave-fade{{animation:wavefade 3s linear infinite;}}
 .cell-wave{{animation:cellwave 7s ease-in-out infinite;}}
 .glyph-gather{{opacity:0;animation:gather 16s ease-in-out infinite;}}
 .snow{{animation:snowfall 14s linear infinite;}}
 @keyframes blink{{0%,45%{{opacity:1}}50%,100%{{opacity:0}}}}
 @keyframes status{{50%{{opacity:.35}}}}
 @keyframes wavesweep{{from{{stroke-dashoffset:0}}to{{stroke-dashoffset:-1000}}}}
+@keyframes wavefade{{0%{{opacity:0}}12%,84%{{opacity:1}}100%{{opacity:0}}}}
 @keyframes cellwave{{0%,7%{{opacity:.35}}14%,86%{{opacity:1}}94%,100%{{opacity:.35}}}}
 @keyframes gather{{0%{{opacity:0;transform:translate(var(--dx),var(--dy))}}12%,83%{{opacity:1;transform:translate(0,0)}}90%,100%{{opacity:0;transform:translate(var(--dx),var(--dy))}}}}
 @keyframes snowfall{{0%{{transform:translate(0,-9px) rotate(0deg);opacity:0}}15%,65%{{opacity:.55}}100%{{transform:translate(-18px,44px) rotate(140deg);opacity:0}}}}
-@media (prefers-reduced-motion: reduce){{*{{animation:none!important}}.motion{{display:none!important}}.wave-sweep{{display:none!important}}.glyph-gather{{opacity:1!important}}.snow{{opacity:.45!important}}}}
+@media (prefers-reduced-motion: reduce){{*{{animation:none!important}}.motion{{display:none!important}}.wave-sweep{{display:none!important}}.wave-fade{{display:none!important}}.glyph-gather{{opacity:1!important}}.snow{{opacity:.45!important}}}}
 """
 
 
@@ -423,12 +425,28 @@ def center_ornament(theme: str, cx: float, cy: float) -> str:
 
 
 def heartbeat(theme: str) -> str:
-    """The horizontal pulse.svg waveform, with a travelling highlight segment."""
+    """The horizontal pulse.svg waveform as a two-slot looping highlight queue."""
     p = PALETTES[theme]
     body = '<g transform="translate(0 -58)">'
     body += path(PULSE_WAVE, p["accent2"], "none", 1.4, 'opacity=".28"')
-    body += path(PULSE_WAVE, p["accent2"], "none", 5.2, 'pathLength="1000" class="wave-sweep" opacity=".10" stroke-linecap="round"')
-    body += path(PULSE_WAVE, p["accent2"], "none", 2.15, 'pathLength="1000" class="wave-sweep" filter="url(#tinyGlow)" stroke-linecap="round"')
+    for delay in (0.0, -1.5):
+        style = f' style="animation-delay:{delay}s"' if delay else ""
+        body += f'<g class="wave-fade"{style}>'
+        body += path(
+            PULSE_WAVE,
+            p["accent2"],
+            "none",
+            5.2,
+            f'pathLength="1000" class="wave-sweep" opacity=".10" stroke-linecap="round"{style}',
+        )
+        body += path(
+            PULSE_WAVE,
+            p["accent2"],
+            "none",
+            2.15,
+            f'pathLength="1000" class="wave-sweep" filter="url(#tinyGlow)" stroke-linecap="round"{style}',
+        )
+        body += "</g>"
     body += "</g>"
     return body
 

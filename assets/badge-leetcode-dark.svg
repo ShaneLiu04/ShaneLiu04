@@ -18,16 +18,18 @@ text{font-family:ui-monospace,"SFMono-Regular","Cascadia Code","Cascadia Mono",M
 .cursor{animation:blink 1.2s step-end infinite;}
 .status{animation:status 2.6s ease-in-out infinite;}
 .wave-sweep{stroke-dasharray:140 2000;animation:wavesweep 3s linear infinite;}
+.wave-fade{animation:wavefade 3s linear infinite;}
 .cell-wave{animation:cellwave 7s ease-in-out infinite;}
 .glyph-gather{opacity:0;animation:gather 16s ease-in-out infinite;}
 .snow{animation:snowfall 14s linear infinite;}
 @keyframes blink{0%,45%{opacity:1}50%,100%{opacity:0}}
 @keyframes status{50%{opacity:.35}}
 @keyframes wavesweep{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+@keyframes wavefade{0%{opacity:0}12%,84%{opacity:1}100%{opacity:0}}
 @keyframes cellwave{0%,7%{opacity:.35}14%,86%{opacity:1}94%,100%{opacity:.35}}
 @keyframes gather{0%{opacity:0;transform:translate(var(--dx),var(--dy))}12%,83%{opacity:1;transform:translate(0,0)}90%,100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
 @keyframes snowfall{0%{transform:translate(0,-9px) rotate(0deg);opacity:0}15%,65%{opacity:.55}100%{transform:translate(-18px,44px) rotate(140deg);opacity:0}}
-@media (prefers-reduced-motion: reduce){*{animation:none!important}.motion{display:none!important}.wave-sweep{display:none!important}.glyph-gather{opacity:1!important}.snow{opacity:.45!important}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.motion{display:none!important}.wave-sweep{display:none!important}.wave-fade{display:none!important}.glyph-gather{opacity:1!important}.snow{opacity:.45!important}}
 </style>
 <rect x="0.5" y="0.5" width="172.4" height="31" rx="4" fill="#0b0f1a" stroke="#26344a"/><path d="M4 .5H82.4V31.5H4A3.5 3.5 0 0 1 .5 28.5V4A3.5 3.5 0 0 1 4 .5Z" fill="#f2a94e" opacity=".10"/><g transform="translate(9 9)" fill="none" stroke="#f2a94e" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="1" width="12" height="12" rx="3"/><path d="M4.5 3.8V9.2H9.2"/><circle cx="9.4" cy="4.1" r="1" fill="#f2a94e" stroke="none"/></g><text x="28" y="21" font-size="9" fill="#f2a94e" class="mono" font-weight="600">leetcode</text><text x="92.4" y="21" font-size="9" fill="#e5edf8" class="mono">ShaneLiu04</text><path d="M160.4 14L165.4 9M162.4 9H165.4V12" stroke="#f2a94e" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
