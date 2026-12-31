@@ -1,6 +1,6 @@
 {
-  "source": "https://github.com/users/ShaneLiu04/contributions?from=2026-01-01&to=2026-12-30",
-  "asOf": "2026-12-30",
+  "source": "https://github.com/users/ShaneLiu04/contributions?from=2026-01-01&to=2026-12-31",
+  "asOf": "2026-12-31",
   "days": [
     {
       "date": "2026-01-01",
@@ -1821,15 +1821,20 @@
       "date": "2026-12-30",
       "level": 1,
       "count": 1
+    },
+    {
+      "date": "2026-12-31",
+      "level": 1,
+      "count": 1
     }
   ],
   "summary": {
-    "total": 3807,
-    "activeDays": 364,
-    "currentStreak": 364,
+    "total": 3808,
+    "activeDays": 365,
+    "currentStreak": 365,
     "currentStart": "2026-01-01",
-    "currentEnd": "2026-12-30",
-    "longestStreak": 364,
-    "longestEnd": "2026-12-30"
+    "currentEnd": "2026-12-31",
+    "longestStreak": 365,
+    "longestEnd": "2026-12-31"
   }
 }
